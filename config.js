@@ -5,3 +5,5 @@ window.LIFE_RPG_CONFIG = {
   // LINE Developers › LIFF 分頁裡的 LIFF ID
   lineLiffId: '',
 };
+apiUrl: '第 2 步的 /exec 網址',
+lineLiffId: '第 1 步的 LIFF ID',
